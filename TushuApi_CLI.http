@@ -1,0 +1,6 @@
+@TushuApi_CLI_HostAddress = http://localhost:5001
+
+GET {{TushuApi_CLI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
